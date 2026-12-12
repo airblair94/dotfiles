@@ -67,6 +67,8 @@ vim.keymap.set('n', '<leader>fr', builtin.lsp_references, { desc = 'Telescope ls
 vim.keymap.set('n', '<leader>fm', ':Noice telescope<CR>', { desc = 'Telescope Noice History' })
 vim.keymap.set('n', '<leader>fa', function() builtin.find_files({ no_ignore = true }) end,
   { desc = 'Telescope find all files' })
+vim.keymap.set('n', '<leader>fw', function() require('telescope').extensions.git_worktree.git_worktrees() end,
+  { desc = 'Telescope worktrees' })
 
 -- Custom Telescope
 local custom_tel = require('config.telescope.telescope-custom')

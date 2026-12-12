@@ -82,5 +82,17 @@ return {
     config = function()
       require("telescope").load_extension "frecency"
     end,
+  },
+  {
+    "ThePrimeagen/git-worktree.nvim",
+    dependencies = {
+      'nvim-telescope/telescope.nvim'
+    },
+    config = function()
+      require("git-worktree").setup({
+        -- change_directory_command = "wt" -- default: "cd",
+      })
+      require("telescope").load_extension("git_worktree")
+    end
   }
 }
