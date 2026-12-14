@@ -82,3 +82,4 @@ fi
 export PATH="$HOME/.tmuxifier/bin:$PATH"
 eval "$(tmuxifier init -)"
 export ANTHROPIC_API_KEY_PERSONAL=$ANTHROPIC_API_KEY_PERSONAL
+export LINEAR_API_KEY=$LINEAR_API_KEY
