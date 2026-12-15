@@ -10,6 +10,10 @@ vim.keymap.set("n", "<C-j>", "<C-w><down>", {})
 vim.keymap.set("n", "<C-k>", "<C-w><up>", {})
 vim.keymap.set("n", "<leader>e", "<Cmd>e<CR>", { desc = "Refresh buffer" })
 
+local mc_ns = vim.api.nvim_create_namespace("nvim.multicursor")
+vim.keymap.set("n", "<leader>mc", function() vim.api.nvim_buf_clear_namespace(0, mc_ns, 0, -1) end,
+  { desc = "Clear multicorsors" })
+
 vim.keymap.set("t", "<C-space>", "<C-\\><C-n>", {})
 vim.keymap.set('n', '<C-_>', function()
     vim.cmd.vnew()
