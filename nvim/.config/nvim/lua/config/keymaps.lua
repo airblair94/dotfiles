@@ -99,7 +99,7 @@ vim.keymap.set('n', '<leader>ss',
 vim.keymap.set('n', '<leader>fs', function() sessions.select() end, { desc = 'Find session' })
 vim.keymap.set('n', '<leader>sc', ":let v:this_session = '' <CR>", { desc = 'Clear session' })
 
--- Resolve and remarks
+-- Resolve and remarks for reviews and claude
 vim.keymap.set({ "n", "x" }, "<leader>rc", "<cmd>RemarkComment<cr>")
 vim.keymap.set("n", "<leader>rf", "<cmd>RemarkComment!<cr>")
 vim.keymap.set("n", "<leader>rd", "<cmd>RemarkDone<cr>")
