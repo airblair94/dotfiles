@@ -98,3 +98,27 @@ vim.keymap.set('n', '<leader>ss',
   { desc = 'Save session' })
 vim.keymap.set('n', '<leader>fs', function() sessions.select() end, { desc = 'Find session' })
 vim.keymap.set('n', '<leader>sc', ":let v:this_session = '' <CR>", { desc = 'Clear session' })
+
+-- Resolve and remarks
+vim.keymap.set({ "n", "x" }, "<leader>rc", "<cmd>RemarkComment<cr>")
+vim.keymap.set("n", "<leader>rf", "<cmd>RemarkComment!<cr>")
+vim.keymap.set("n", "<leader>rd", "<cmd>RemarkDone<cr>")
+vim.keymap.set("n", "<leader>rdd", "<cmd>RemarkDelete<cr>")
+vim.keymap.set("n", "<leader>rv", "<cmd>RemarkView<cr>")
+vim.keymap.set("n", "<leader>re", "<cmd>RemarkEdit<cr>")
+vim.keymap.set("n", "<leader>rg", "<cmd>RemarkExport github<cr>")
+vim.keymap.set("n", "<leader>rs", "<cmd>RemarkComments<cr>")
+vim.keymap.set("n", "<leader>rca", "<cmd>RemarkClear<cr>")
+
+vim.keymap.set("n", "<leader>zd", "<cmd>Zdiff<cr>", { desc = "Zdiff (uncommitted)" })
+vim.keymap.set("n", "<leader>zD", function()
+  vim.ui.input({ prompt = "Zdiff against branch: ", default = "develop" }, function(input)
+    if input and input ~= "" then
+      vim.cmd("Zdiff " .. input)
+    end
+  end)
+end, { desc = "Zdiff against chosen branch" })
+
+vim.keymap.set("n", "<leader>gsh", function()
+  require("gitsigns").toggle_linehl()
+end, { desc = "Gitsigns toggle line highlight" })
