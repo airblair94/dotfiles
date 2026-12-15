@@ -2,7 +2,7 @@ return {
   {
     'DrKJeff16/project.nvim',
     config = function()
-      require("project_nvim").setup {
+      require("project").setup {
         -- patterns = { 'enodo', '.git', 'Makefile', '_darcs', '.hg', '.bzr', '.svn', 'pkg', 'node_modules', 'CMakeLists.txt' },
         patterns = { 'finex-mono', '.git' },
         -- exclude_dirs = { '~/enodo/finex-mono/backend/*', '~/enodo/finex-mono/frontend/*' },
