@@ -9,6 +9,7 @@ vim.api.nvim_create_autocmd("FileType", {
   end
 })
 
+-- Making sure terminals don't open with line numbers or relative numbers
 vim.api.nvim_create_autocmd("TermOpen", {
   group = vim.api.nvim_create_augroup('custom-term-open', { clear = true }),
   callback = function()
