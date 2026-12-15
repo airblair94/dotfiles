@@ -1,6 +1,6 @@
 return {
   {
-    'ahmedkhalf/project.nvim',
+    'DrKJeff16/project.nvim',
     config = function()
       require("project_nvim").setup {
         -- patterns = { 'enodo', '.git', 'Makefile', '_darcs', '.hg', '.bzr', '.svn', 'pkg', 'node_modules', 'CMakeLists.txt' },
