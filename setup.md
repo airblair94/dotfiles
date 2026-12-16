@@ -42,3 +42,11 @@
 - nvm
 - nodejs
 - stow
+
+## ai agents (`stow agents` -> ~/.agents)
+Shared rules (`~/.agents/AGENTS.md`) and skills (`~/.agents/skills/`) for any AI coding tool.
+- Claude Code:
+  - `mkdir -p ~/.claude/skills && ln -s ~/.agents/skills/* ~/.claude/skills/`
+  - add `@~/.agents/AGENTS.md` to `~/.claude/CLAUDE.md`
+- OpenCode: reads `~/.agents/skills` on its own
+  - `ln -s ~/.agents/AGENTS.md ~/.config/opencode/AGENTS.md`
